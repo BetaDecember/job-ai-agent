@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Application form</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 20px;
+        color: #18212f;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+      fieldset {
+        margin: 0 0 16px;
+        border: 0;
+        padding: 0;
+      }
+      legend {
+        margin-bottom: 12px;
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px 14px;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      input,
+      select {
+        width: 100%;
+        box-sizing: border-box;
+        border: 1px solid #c7d0dc;
+        border-radius: 7px;
+        padding: 9px 10px;
+        font: inherit;
+        font-size: 13px;
+      }
+      .wide {
+        grid-column: 1 / -1;
+      }
+      iframe {
+        width: 100%;
+        height: 150px;
+        border: 1px solid #d9e0ea;
+        border-radius: 10px;
+        background: #fff;
+      }
+      button {
+        border: 0;
+        border-radius: 8px;
+        background: #185a4a;
+        padding: 10px 16px;
+        color: #fff;
+        font: inherit;
+        font-weight: 600;
+      }
+    </style>
+  </head>
+  <body>
+    <form
+      onsubmit="
+        event.preventDefault()
+        window.__submitted = true
+      "
+    >
+      <fieldset>
+        <legend>Your details</legend>
+        <div class="grid">
+          <label class="wide">
+            Full name
+            <input name="full_name" type="text" autocomplete="name" required />
+          </label>
+          <label>
+            Email
+            <input name="email" type="email" autocomplete="email" required />
+          </label>
+          <label>
+            Phone
+            <input name="phone" type="tel" autocomplete="tel" />
+          </label>
+          <label>
+            Work authorisation
+            <select name="work_authorisation">
+              <option value="">Select…</option>
+              <option value="citizen">US citizen</option>
+              <option value="permanent">Permanent resident</option>
+              <option value="visa">Need sponsorship</option>
+            </select>
+          </label>
+          <label>
+            Resume
+            <input name="resume" type="file" accept=".pdf,.docx" />
+          </label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Links</legend>
+        <iframe title="Portfolio details" src="/nested-form.html"></iframe>
+      </fieldset>
+
+      <button type="submit">Submit application</button>
+    </form>
+  </body>
+</html>

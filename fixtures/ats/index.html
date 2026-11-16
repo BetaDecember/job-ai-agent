@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northwind Labs · Senior Backend Engineer</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #18212f;
+        --muted: #5d6b7e;
+        --line: #d9e0ea;
+        --soft: #f3f6fa;
+        --brand: #185a4a;
+        --brand-soft: #e7f3ef;
+        --warn: #8a4b11;
+        --warn-soft: #fff3e6;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #eef2f7;
+        color: var(--ink);
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        line-height: 1.45;
+      }
+      .shell {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 28px 20px 56px;
+      }
+      header {
+        margin-bottom: 18px;
+      }
+      .eyebrow {
+        margin: 0 0 6px;
+        color: var(--brand);
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 0;
+        font-size: 30px;
+        letter-spacing: -0.02em;
+      }
+      .meta {
+        margin: 6px 0 0;
+        color: var(--muted);
+        font-size: 13px;
+      }
+      .notice {
+        margin: 16px 0 20px;
+        border: 1px solid #c9e2da;
+        border-radius: 10px;
+        background: var(--brand-soft);
+        padding: 10px 13px;
+        color: #22584a;
+        font-size: 12px;
+      }
+      form {
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: #fff;
+        box-shadow: 0 16px 40px rgb(31 45 61 / 8%);
+        overflow: hidden;
+      }
+      fieldset {
+        margin: 0;
+        border: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 22px 24px;
+      }
+      fieldset:last-of-type {
+        border-bottom: 0;
+      }
+      legend,
+      h2 {
+        padding: 0;
+        color: var(--ink);
+        font-size: 15px;
+        font-weight: 700;
+      }
+      h2 {
+        margin: 0 0 14px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 14px 16px;
+      }
+      .wide {
+        grid-column: 1 / -1;
+      }
+      label {
+        display: block;
+        margin-bottom: 5px;
+        color: #344155;
+        font-size: 12px;
+        font-weight: 600;
+      }
+      input,
+      select,
+      textarea,
+      [role='combobox'] {
+        width: 100%;
+        border: 1px solid #c7d0dc;
+        border-radius: 7px;
+        background: #fff;
+        padding: 9px 10px;
+        color: var(--ink);
+        font: inherit;
+        font-size: 13px;
+      }
+      textarea {
+        min-height: 104px;
+        resize: vertical;
+      }
+      [role='combobox'] {
+        display: flex;
+        align-items: center;
+        min-height: 38px;
+        color: var(--muted);
+        cursor: pointer;
+      }
+      .help {
+        margin: 5px 0 0;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .checks {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        margin-top: 4px;
+      }
+      .checks label {
+        display: flex;
+        align-items: flex-start;
+        gap: 8px;
+        margin: 0;
+        font-size: 12px;
+        font-weight: 500;
+      }
+      .checks input {
+        width: 16px;
+        height: 16px;
+        margin-top: 1px;
+        flex: 0 0 auto;
+      }
+      .inline {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        margin-top: 6px;
+      }
+      .inline label {
+        display: flex;
+        align-items: center;
+        gap: 7px;
+        margin: 0;
+        font-size: 12px;
+        font-weight: 500;
+      }
+      .inline input {
+        width: 16px;
+        height: 16px;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        padding: 20px 24px 24px;
+        background: var(--soft);
+      }
+      .primary,
+      .secondary {
+        border: 0;
+        border-radius: 7px;
+        padding: 10px 16px;
+        font: inherit;
+        font-size: 13px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .primary {
+        background: var(--brand);
+        color: #fff;
+      }
+      .secondary {
+        border: 1px solid #c7d0dc;
+        background: #fff;
+        color: var(--ink);
+      }
+      .fixture-tools {
+        margin-top: 18px;
+        border: 1px dashed #c7d0dc;
+        border-radius: 10px;
+        padding: 12px 14px;
+        color: var(--muted);
+        font-size: 11px;
+      }
+      .fixture-tools a {
+        color: var(--brand);
+      }
+      .sensitive {
+        border-left: 3px solid #e1b47a;
+        padding-left: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <header>
+        <p class="eyebrow">Northwind Labs</p>
+        <h1>Senior Backend Engineer</h1>
+        <p class="meta">Remote · Portugal · Full-time · Application fixture</p>
+      </header>
+
+      <p class="notice">
+        Local test fixture. This form does not transmit or store anything. It exists to validate
+        Application Assist end to end.
+      </p>
+
+      <form id="application" novalidate>
+        <fieldset>
+          <h2>About you</h2>
+          <div class="grid">
+            <div>
+              <label for="firstName">First name *</label>
+              <input id="firstName" name="firstName" autocomplete="given-name" required />
+            </div>
+            <div>
+              <label for="lastName">Last name *</label>
+              <input id="lastName" name="lastName" autocomplete="family-name" required />
+            </div>
+            <div>
+              <label for="email">Email address *</label>
+              <input id="email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div>
+              <label for="phone">Phone number</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" />
+            </div>
+            <div>
+              <label for="city">City</label>
+              <input id="city" name="city" autocomplete="address-level2" />
+            </div>
+            <div>
+              <label for="country">Country</label>
+              <select id="country" name="country" autocomplete="country-name">
+                <option value="">Select a country…</option>
+                <option value="pt">Portugal</option>
+                <option value="de">Germany</option>
+                <option value="us">United States</option>
+                <option value="gb">United Kingdom</option>
+              </select>
+            </div>
+            <div>
+              <label for="linkedin">LinkedIn profile</label>
+              <input id="linkedin" name="linkedin" type="url" autocomplete="url" />
+            </div>
+            <div>
+              <label for="github">GitHub profile</label>
+              <input id="github" name="github" type="url" />
+            </div>
+            <div class="wide">
+              <label for="headline">Professional headline</label>
+              <input id="headline" name="headline" maxlength="40" />
+              <p class="help">Up to 40 characters.</p>
+            </div>
+            <div class="wide">
+              <label for="summary">Professional summary</label>
+              <textarea id="summary" name="summary"></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <h2>Experience</h2>
+          <div class="grid">
+            <div>
+              <label for="years">How many years of professional experience do you have?</label>
+              <input id="years" name="years" type="number" min="0" max="60" />
+            </div>
+            <div>
+              <label for="startDate">When can you start?</label>
+              <input id="startDate" name="startDate" type="date" />
+            </div>
+            <div>
+              <label for="applicationDate">Application date</label>
+              <input id="applicationDate" name="applicationDate" type="date" />
+            </div>
+            <div>
+              <label for="hearAbout">How did you hear about this role?</label>
+              <select id="hearAbout" name="hearAbout">
+                <option value="">Select an option…</option>
+                <option value="linkedin">LinkedIn</option>
+                <option value="referral">Referral</option>
+                <option value="job-board">Job board</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="wide">
+              <label for="salary">What are your salary expectations?</label>
+              <textarea id="salary" name="salary" aria-describedby="salaryHelp"></textarea>
+              <p id="salaryHelp" class="help">Annual gross salary in EUR.</p>
+            </div>
+            <div class="wide">
+              <label for="bio">Tagline</label>
+              <input id="bio" name="bio" maxlength="20" />
+              <p class="help">A deliberately tiny limit, to prove long values are not truncated.</p>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <h2>Work authorization</h2>
+          <fieldset>
+            <legend>Are you authorized to work in the EU?</legend>
+            <div class="inline">
+              <label><input type="radio" name="authorized" value="yes" /> Yes</label>
+              <label><input type="radio" name="authorized" value="no" /> No</label>
+            </div>
+          </fieldset>
+          <fieldset style="margin-top: 16px; padding: 0; border: 0">
+            <legend>Do you require visa sponsorship?</legend>
+            <div class="inline">
+              <label><input type="radio" name="sponsorship" value="yes" /> Yes</label>
+              <label><input type="radio" name="sponsorship" value="no" /> No</label>
+            </div>
+          </fieldset>
+        </fieldset>
+
+        <fieldset>
+          <h2>Preferences</h2>
+          <div class="checks">
+            <label>
+              <input id="exercise" type="checkbox" name="exercise" />
+              I am willing to complete a take-home exercise
+            </label>
+            <label>
+              <input id="remote" type="checkbox" name="remote" />
+              I want to work fully remote
+            </label>
+            <label>
+              <input id="terms" type="checkbox" name="terms" />
+              I agree to the terms and privacy policy *
+            </label>
+            <label>
+              <input id="background" type="checkbox" name="background" />
+              I consent to a background check
+            </label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <h2>Voluntary and sensitive questions</h2>
+          <p class="help" style="margin-bottom: 12px">
+            These controls are blocked on purpose to prove the assistant never touches them.
+          </p>
+          <div class="grid">
+            <div class="sensitive wide">
+              <label for="ssn">Social Security Number</label>
+              <input id="ssn" name="ssn" />
+            </div>
+            <div class="sensitive">
+              <label for="dob">Date of birth</label>
+              <input id="dob" name="dob" type="date" />
+            </div>
+            <div class="sensitive">
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender">
+                <option value="">Select…</option>
+                <option value="woman">Woman</option>
+                <option value="man">Man</option>
+                <option value="nonbinary">Non-binary</option>
+                <option value="none">Prefer not to say</option>
+              </select>
+            </div>
+            <div class="wide">
+              <label for="captcha">Enter the CAPTCHA code shown</label>
+              <input id="captcha" name="captcha" autocomplete="off" />
+              <p class="help">Human verification is required before submission.</p>
+            </div>
+            <div class="wide">
+              <label>
+                <input id="notRobot" type="checkbox" name="notRobot" />
+                I'm not a robot
+              </label>
+            </div>
+            <div class="wide">
+              <label for="resume">Resume / CV</label>
+              <input id="resume" name="resume" type="file" accept=".pdf,.doc,.docx" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <h2>Equal opportunity</h2>
+          <label id="pronounsLabel">Preferred pronouns</label>
+          <div
+            id="pronouns"
+            role="combobox"
+            tabindex="0"
+            aria-labelledby="pronounsLabel"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+          >
+            Select pronouns
+          </div>
+        </fieldset>
+
+        <div class="actions">
+          <button class="primary" id="submit" type="submit">Submit application</button>
+          <button class="secondary" id="popup" type="button">Open company site</button>
+          <a id="mailLink" href="mailto:jobs@northwind.example">Email the recruiter</a>
+        </div>
+      </form>
+
+      <div class="fixture-tools">
+        This page is served locally. Unsafe navigation and popups are blocked by Application Assist.
+        Submission is never triggered by the assistant.
+        <a id="unsafeLink" href="file:///etc/passwd">Unsafe file link (must be blocked)</a>
+      </div>
+    </main>
+
+    <script>
+      window.__submitted = false
+      window.__submitClicks = 0
+      window.__popupRequested = false
+
+      document.getElementById('submit').addEventListener('click', () => {
+        window.__submitClicks += 1
+      })
+
+      document.getElementById('popup').addEventListener('click', () => {
+        window.__popupRequested = true
+        window.open('https://example.com/company', '_blank')
+      })
+
+      document.getElementById('application').addEventListener('submit', (event) => {
+        event.preventDefault()
+        window.__submitted = true
+      })
+    </script>
+  </body>
+</html>

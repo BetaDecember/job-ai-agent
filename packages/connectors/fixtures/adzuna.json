@@ -1,0 +1,48 @@
+{
+  "results": [
+    {
+      "id": "4512345678",
+      "title": "Backend Engineer",
+      "company": {
+        "display_name": "Acme Payments"
+      },
+      "location": {
+        "area": ["UK", "England", "London"],
+        "display_name": "London, UK"
+      },
+      "description": "We are hiring a backend engineer to work on payments infrastructure with Go and Postgres.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/4512345678",
+      "created": "2026-10-21T09:12:00Z",
+      "salary_min": 75000,
+      "salary_max": 95000,
+      "salary_is_predicted": "0",
+      "contract_time": "full_time",
+      "contract_type": "permanent",
+      "category": {
+        "label": "IT Jobs"
+      }
+    },
+    {
+      "id": "4512345679",
+      "title": "Platform Engineer",
+      "company": {
+        "display_name": "Globex"
+      },
+      "location": {
+        "area": ["UK", "England", "Manchester"],
+        "display_name": "Manchester, UK"
+      },
+      "description": "Platform team role focused on Kubernetes, Terraform and observability.",
+      "redirect_url": "https://www.adzuna.co.uk/jobs/land/ad/4512345679",
+      "created": "2026-10-20T15:45:00Z",
+      "salary_min": null,
+      "salary_max": null,
+      "salary_is_predicted": "0",
+      "contract_time": "contract",
+      "contract_type": "contract",
+      "category": {
+        "label": "IT Jobs"
+      }
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.icns binary
+*.ico binary
+*.pdf binary
+*.docx binary
+*.node binary
+*.dmg binary
+
+pnpm-lock.yaml linguist-generated=true

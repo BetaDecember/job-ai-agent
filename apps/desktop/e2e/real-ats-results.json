@@ -1,0 +1,792 @@
+{
+  "measuredAt": "2026-11-09T08:22:52.619Z",
+  "results": [
+    {
+      "source": "greenhouse",
+      "company": "Fanatics Betting & Gaming",
+      "url": "https://job-boards.greenhouse.io/fanaticsfbg/jobs/4483677009",
+      "mapped": true,
+      "error": null,
+      "loadMs": 11198,
+      "fieldCount": 22,
+      "proposed": 5,
+      "manual": 13,
+      "blocked": 4,
+      "labels": [
+        "First Name",
+        "Last Name",
+        "Preferred First Name",
+        "Email",
+        "Attach",
+        "Attach",
+        "LinkedIn Profile",
+        "Website",
+        "What is your base salary compensation expectation?",
+        "Location (City)",
+        "Are you over the age of 18 ?",
+        "How did you hear about Fanatics?",
+        "Do you now require visa sponsorship for employment?",
+        "Will you in future require visa sponsorship to maintain work authorization?",
+        "Are you able to provide proof of your legal work authorization?",
+        "Are you now, or have you ever been employed by Fanatics, Inc. or any of its affiliates or subsidiaries?",
+        "Are you bound by any restrictive covenants (non-compete, non-solicitation)?",
+        "Gender",
+        "Are you Hispanic/Latino?",
+        "Veteran Status",
+        "Country",
+        "Phone"
+      ],
+      "types": {
+        "text": 7,
+        "file": 2,
+        "unsupported": 12,
+        "tel": 1
+      },
+      "warnings": [],
+      "pageTitle": "Job Application for Senior Platform Engineer at Fanatics Betting & Gaming",
+      "fields": [
+        {
+          "label": "First Name",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Last Name",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Preferred First Name",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Email",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Attach",
+          "groupLabel": null,
+          "fieldType": "file",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Attach",
+          "groupLabel": null,
+          "fieldType": "file",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "LinkedIn Profile",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Website",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "What is your base salary compensation expectation?",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Location (City)",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Are you over the age of 18 ?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "How did you hear about Fanatics?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Do you now require visa sponsorship for employment?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Will you in future require visa sponsorship to maintain work authorization?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Are you able to provide proof of your legal work authorization?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Are you now, or have you ever been employed by Fanatics, Inc. or any of its affiliates or subsidiaries?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Are you bound by any restrictive covenants (non-compete, non-solicitation)?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Gender",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Are you Hispanic/Latino?",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Veteran Status",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Country",
+          "groupLabel": null,
+          "fieldType": "unsupported",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Phone",
+          "groupLabel": null,
+          "fieldType": "tel",
+          "state": "proposed",
+          "proposed": true
+        }
+      ],
+      "reportPath": null,
+      "audit": ["session_opened", "navigation", "mapped"],
+      "captchaExposed": false
+    },
+    {
+      "source": "lever",
+      "company": "MoonPay",
+      "url": "https://jobs.lever.co/moonpay/8d2db84b-1183-4165-acef-0f5e653956e3/apply",
+      "mapped": true,
+      "error": null,
+      "loadMs": 8053,
+      "fieldCount": 26,
+      "proposed": 3,
+      "manual": 23,
+      "blocked": 0,
+      "labels": [
+        "Type your response",
+        "Full name ✱",
+        "Email ✱",
+        "Phone",
+        "Current location ✱",
+        "Current company",
+        "LinkedIn URL ✱",
+        "GitHub/Portfolio URL",
+        "MoonPay",
+        "cards[aae745a0-dcbf-4dfe-b87e-3a247a8b22e6][field2]",
+        "Resume/CV ✱ ATTACH RESUME/CV",
+        "I have friends/family who work at MoonPay",
+        "I have participated in event with MoonPay presence (conference, meet-up, job fair, etc.)",
+        "Social media or online ads (LinkedIn post or ad, Facebook, Instagram, Google Ads, etc.))",
+        "Media (newspaper, magazine, news website, TV, etc.)",
+        "Job portal or job search (LinkedIn, Google search, etc.)",
+        "I am a MoonPay customer",
+        "A MoonPay recruiter contacted me",
+        "Other",
+        "0 to 1 month",
+        "2 months",
+        "3+ months",
+        "Yes",
+        "No",
+        "Yes",
+        "No"
+      ],
+      "types": {
+        "text": 8,
+        "email": 1,
+        "select": 1,
+        "file": 1,
+        "radio": 15
+      },
+      "warnings": [],
+      "pageTitle": "MoonPay - Senior/Staff Software Engineer, Developer Platform",
+      "fields": [
+        {
+          "label": "Type your response",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Full name ✱",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Email ✱",
+          "groupLabel": null,
+          "fieldType": "email",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Phone",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Current location ✱",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Current company",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "LinkedIn URL ✱",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "GitHub/Portfolio URL",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "MoonPay",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "cards[aae745a0-dcbf-4dfe-b87e-3a247a8b22e6][field2]",
+          "groupLabel": null,
+          "fieldType": "select",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Resume/CV ✱ ATTACH RESUME/CV",
+          "groupLabel": null,
+          "fieldType": "file",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "I have friends/family who work at MoonPay",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "I have participated in event with MoonPay presence (conference, meet-up, job fair, etc.)",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Social media or online ads (LinkedIn post or ad, Facebook, Instagram, Google Ads, etc.))",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Media (newspaper, magazine, news website, TV, etc.)",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Job portal or job search (LinkedIn, Google search, etc.)",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "I am a MoonPay customer",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "A MoonPay recruiter contacted me",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Other",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "0 to 1 month",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "2 months",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "3+ months",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Yes",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "No",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Yes",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "No",
+          "groupLabel": null,
+          "fieldType": "radio",
+          "state": "manual",
+          "proposed": false
+        }
+      ],
+      "reportPath": null,
+      "audit": ["session_opened", "navigation", "mapped"],
+      "captchaExposed": false
+    },
+    {
+      "source": "ashby",
+      "company": "Dyna Robotics",
+      "url": "https://jobs.ashbyhq.com/dyna-robotics/bc58be77-e81e-4a39-bdbb-257b8f4f0dfd/application",
+      "mapped": true,
+      "error": null,
+      "loadMs": 3744,
+      "fieldCount": 40,
+      "proposed": 2,
+      "manual": 2,
+      "blocked": 36,
+      "labels": [
+        "Choose file",
+        "Name*",
+        "Email*",
+        "Resume*",
+        "Under 30",
+        "30-39",
+        "40-49",
+        "50-59",
+        "60 or older",
+        "I prefer not to answer",
+        "Man",
+        "Woman",
+        "Non-Binary",
+        "Another Gender Identity",
+        "I prefer not to answer",
+        "Yes",
+        "No",
+        "I prefer not to answer",
+        "Bisexual",
+        "Lesbian",
+        "Gay",
+        "Queer",
+        "Heterosexual / straight",
+        "Other",
+        "I prefer not to answer",
+        "Asian or Asian American",
+        "Black or African American",
+        "Hispanic or Latine",
+        "Indigenous or Native American",
+        "Native Hawaiian or Other Pacific Islander",
+        "White",
+        "Other",
+        "I prefer not to answer",
+        "Person with disability",
+        "Neurodiverse",
+        "Veteran",
+        "Parent",
+        "Refugee or immigrant",
+        "None of the above",
+        "I prefer not to answer"
+      ],
+      "types": {
+        "file": 2,
+        "text": 1,
+        "email": 1,
+        "radio": 14,
+        "checkbox": 22
+      },
+      "warnings": [],
+      "pageTitle": "Software Engineer, Applications @ Dyna Robotics",
+      "fields": [
+        {
+          "label": "Choose file",
+          "groupLabel": null,
+          "fieldType": "file",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Name*",
+          "groupLabel": null,
+          "fieldType": "text",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Email*",
+          "groupLabel": null,
+          "fieldType": "email",
+          "state": "proposed",
+          "proposed": true
+        },
+        {
+          "label": "Resume*",
+          "groupLabel": null,
+          "fieldType": "file",
+          "state": "manual",
+          "proposed": false
+        },
+        {
+          "label": "Under 30",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "30-39",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "40-49",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "50-59",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "60 or older",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "What is your current age?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Man",
+          "groupLabel": "What is your gender identity?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Woman",
+          "groupLabel": "What is your gender identity?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Non-Binary",
+          "groupLabel": "What is your gender identity?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Another Gender Identity",
+          "groupLabel": "What is your gender identity?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "What is your gender identity?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Yes",
+          "groupLabel": "Do you identify as transgender?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "No",
+          "groupLabel": "Do you identify as transgender?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "Do you identify as transgender?",
+          "fieldType": "radio",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Bisexual",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Lesbian",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Gay",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Queer",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Heterosexual / straight",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Other",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "How do you identify your sexual orientation? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Asian or Asian American",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Black or African American",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Hispanic or Latine",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Indigenous or Native American",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Native Hawaiian or Other Pacific Islander",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "White",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Other",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "Which ethnicity(ies) do you identify with? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Person with disability",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Neurodiverse",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Veteran",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Parent",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "Refugee or immigrant",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "None of the above",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        },
+        {
+          "label": "I prefer not to answer",
+          "groupLabel": "Which of the following communities do you belong to? Please select all that apply.",
+          "fieldType": "checkbox",
+          "state": "blocked",
+          "proposed": false
+        }
+      ],
+      "reportPath": null,
+      "audit": ["session_opened", "navigation", "mapped"],
+      "captchaExposed": false
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "measuredAt": "2026-11-09T08:24:31.745Z",
+  "budgets": {
+    "coldStartMs": 2500,
+    "databaseBootMs": 300,
+    "rendererGzipBytes": 409600,
+    "idleMemoryMb": 350
+  },
+  "coldStartMs": 1177,
+  "windowReadyMs": 950,
+  "databaseBootMs": 16,
+  "databaseBytes": 364544,
+  "migrations": 6,
+  "rendererJsGzipBytes": 207174,
+  "rendererCssGzipBytes": 6892,
+  "rendererBundleGzipBytes": 214066,
+  "idleMemoryMb": 338.2,
+  "processes": [
+    {
+      "type": "Browser",
+      "memoryMb": 152.4
+    },
+    {
+      "type": "GPU",
+      "memoryMb": 60.6
+    },
+    {
+      "type": "Utility",
+      "memoryMb": 28.6
+    },
+    {
+      "type": "Tab",
+      "memoryMb": 96.5
+    }
+  ],
+  "checks": {
+    "coldStart": true,
+    "databaseBoot": true,
+    "rendererBundle": true,
+    "idleMemory": true
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "data": [
+    {
+      "slug": "senior-product-manager-ii-consumer-all-genders-berlin-berlin-142695",
+      "company_name": "hellofresh",
+      "title": "Senior Product Manager II, Consumer (all genders)",
+      "description": "&lt;h2&gt;&lt;strong&gt;The role&lt;/strong&gt;&lt;/h2&gt;\n&lt;p&gt;HelloFresh serves millions of customers weekly across 18 business units and 8 brands worldwide. At the heart of our product is a belief that every customer deserves a menu that feels like it was made for them, the right meals, at the right time, for the right person. We call it the Sous Chef vision.&lt;/p&gt;\n&lt;p&gt;As &lt;strong&gt;Senior PM II on the Personalization Experience team&lt;/strong&gt;, you own what makes that vision real and&amp;nbsp;&lt;em&gt;felt&lt;/em&gt;. You&#39;re not building the ranking algorithm, you&#39;re building the experiences that make customers trust it, the data collection that makes it smart, and the moments where someone thinks: &lt;em&gt;this app actually knows me&lt;/em&gt;.&lt;/p&gt;\n&lt;p&gt;This is a high-autonomy role at the intersection of consumer UX, engineering, and ML systems. The problems are genuinely hard, the scale is real, and the decisions are yours to make.&lt;/p&gt;\n&lt;h2&gt;&lt;strong&gt;What you’ll do&lt;/strong&gt;&lt;/h2&gt;\n&lt;ul&gt;\n&lt;li&gt;&lt;strong&gt;Food Profile Quality &amp;amp; Signal Collection:&lt;/strong&gt; The food profile is the raw mater",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-product-manager-ii-consumer-all-genders-berlin-berlin-142695",
+      "tags": ["Tech Consumer - Product"],
+      "job_types": [],
+      "location": "Berlin, Berlin",
+      "created_at": 1792997725
+    },
+    {
+      "slug": "senior-data-platform-engineer-intelligent-platforms-all-genders-berlin-berlin-263684",
+      "company_name": "hellofresh",
+      "title": "Senior Data Platform Engineer, Intelligent Platforms (all genders)",
+      "description": "&lt;h2&gt;About the role&lt;/h2&gt;\n&lt;p&gt;At HelloFresh, data is at the heart of everything we do — from the moment a customer places an order to the way we forecast demand, optimize our supply chain, and personalize experiences for millions of people. Making that data fast, reliable, and available is what our Data Platform makes possible.&lt;/p&gt;\n&lt;p&gt;We are looking for a &lt;strong&gt;Senior Data Platform Engineer&lt;/strong&gt; to join our &lt;strong&gt;Operational Data Platform&lt;/strong&gt; team — the squad that ensures operational data is created, delivered, and shared downstream reliably, cost-efficiently, and with the quality guarantees that everything downstream depends on — so the analytics layer receives quality data, ready to be turned into governed assets. You will build the streaming, messaging, and self-service provisioning systems that hundreds of backend and data engineers rely on every day.&lt;/p&gt;\n&lt;p&gt;This is a hands-on engineering role at the core of our platform. You&#39;ll own critical infrastructure, drive efficiency, and help define the &quot;golden path&quot; that makes it effortless for engineers across the company to store and stream thei",
+      "remote": false,
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-data-platform-engineer-intelligent-platforms-all-genders-berlin-berlin-263684",
+      "tags": ["Tech"],
+      "job_types": [],
+      "location": "Berlin, Berlin",
+      "created_at": 1792997725
+    }
+  ],
+  "links": {
+    "first": "https://www.arbeitnow.com/api/job-board-api?page=1",
+    "last": null,
+    "prev": null,
+    "next": "https://www.arbeitnow.com/api/job-board-api?page=2"
+  },
+  "meta": {
+    "current_page": 1,
+    "current_page_url": "https://www.arbeitnow.com/api/job-board-api?page=1",
+    "from": 1,
+    "path": "https://www.arbeitnow.com/api/job-board-api",
+    "per_page": 300,
+    "to": 300,
+    "terms": "This is a free public API for jobs, please do not abuse. I would appreciate linking back to the site. By using the API, you agree to the terms of service present on Arbeitnow.com",
+    "info": "Jobs are updated every hour and order by the `created_at` timestamp. Use `?page=` to paginate. Read more information here: https://www.arbeitnow.com/blog/job-board-api"
+  }
+}

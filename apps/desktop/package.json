@@ -1,0 +1,104 @@
+{
+  "name": "@job-ai/desktop",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Job AI Agent desktop application",
+  "main": "./out/main/index.js",
+  "scripts": {
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "start": "electron-vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.node.json && tsc --noEmit -p tsconfig.web.json",
+    "lint": "eslint src",
+    "test": "vitest run --passWithNoTests",
+    "test:e2e": "pnpm build && node e2e/smoke.mjs",
+    "test:perf": "pnpm build && node e2e/perf.mjs",
+    "test:iframe": "pnpm build && node e2e/iframe.mjs",
+    "test:real-ats": "pnpm build && node e2e/real-ats.mjs",
+    "test:search": "pnpm build && node e2e/search.mjs",
+    "test:profile": "pnpm build && node e2e/profile.mjs",
+    "test:packaged": "node e2e/packaged.mjs",
+    "postinstall": "electron-builder install-app-deps",
+    "pack": "pnpm build && electron-builder --dir",
+    "dist": "pnpm build && electron-builder",
+    "clean": "rm -rf out release *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@job-ai/agents": "workspace:*",
+    "@job-ai/connectors": "workspace:*",
+    "@job-ai/core": "workspace:*",
+    "@job-ai/db": "workspace:*",
+    "@job-ai/llm": "workspace:*",
+    "@napi-rs/keyring": "^2.1.2",
+    "better-sqlite3": "^13.0.3",
+    "docx": "^9.15.1",
+    "mammoth": "^1.13.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^6.4.299",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electron-toolkit/utils": "^4.0.0",
+    "@job-ai/ui": "workspace:*",
+    "@tailwindcss/vite": "^4.3.3",
+    "@types/better-sqlite3": "^9.6.0",
+    "@types/node": "^24.19.2",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.2.0",
+    "electron": "45.0.0",
+    "electron-builder": "^26.15.3",
+    "electron-vite": "^6.0.0",
+    "playwright-core": "^1.64.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.3",
+    "typescript": "5.9.3",
+    "vite": "^7.3.7",
+    "vitest": "^4.1.12"
+  },
+  "build": {
+    "appId": "com.jobai.agent",
+    "productName": "Job AI Agent",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "out/**/*",
+      "package.json"
+    ],
+    "electronFuses": {
+      "runAsNode": false,
+      "enableCookieEncryption": true,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true,
+      "grantFileProtocolExtraPrivileges": false
+    },
+    "asarUnpack": [
+      "**/node_modules/better-sqlite3/**",
+      "**/node_modules/@napi-rs/keyring/**",
+      "**/node_modules/@napi-rs/keyring-*/**"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "hardenedRuntime": true,
+      "gatekeeperAssess": false,
+      "entitlements": "build/entitlements.mac.plist",
+      "entitlementsInherit": "build/entitlements.mac.plist"
+    },
+    "dmg": {
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    }
+  }
+}

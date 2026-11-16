@@ -1,0 +1,69 @@
+{
+  "comments": "21/08/2026: Cursor pagination is now available and is the preferred way to page through the feed. Pass the nextCursor value from each response back as ?cursor=. It is faster than offset and will never return the same job twice. The offset parameter is deprecated and will be removed in a future release. 13/03/2026: The API has been updated to include the companySlug field in the response.",
+  "totalCount": 20,
+  "jobs": [
+    {
+      "title": "Technical Solutions Engineer",
+      "excerpt": "Schema App is a fast-growing, profitable SaaS company headquartered in Guelph, Ontario, with a team across Canada.",
+      "companyName": "Schema App",
+      "companySlug": "schema-app",
+      "companyLogo": "https://cdn-images.himalayas.app/uulctajng4x1w04phoh45lkl6k9s",
+      "employmentType": "Full Time",
+      "minSalary": 110000,
+      "maxSalary": 120000,
+      "salaryPeriod": "annual",
+      "seniority": ["Mid-level"],
+      "currency": "CAD",
+      "locationRestrictions": ["Canada"],
+      "timezoneRestrictions": [-8, -7, -6, -5, -4, -3.5],
+      "categories": [
+        "Technical-Solutions-Engineer",
+        "Solutions-Engineer",
+        "Field-Engineer",
+        "Integration-Engineer",
+        "Technical-Operations-Solutions-Engineer",
+        "Technical-Solution-Analyst",
+        "Technical-Solution-Specialist",
+        "Technical-Solutions-Specialist"
+      ],
+      "parentCategories": ["Developer"],
+      "description": "<p><a href=\"https://himalayas.app/companies/schema-app\">Schema App</a> is a fast-growing, profitable SaaS company headquartered in Guelph, Ontario, with a team across Canada. We’re a smart, collaborative group driven by a shared mission: to become a global leader in enterprise marketing technology and help organizations future-proof for the age of AI.<br>We work with some of the world’s most recognized enterprises, including SAP, Wells Fargo, and Henry Ford Health, to give them control over how their brand is understood and represented by AI across search and digital experiences.</p><p>At our core, we believe that in the age of AI, a brand is only as strong as the data behind it and the connections within it. As search evolves into AI-driven and agent-led experiences, that foundation becomes critical. That’s why we’re building the infrastructure enterprises need to control how they show up in AI today and compete in the agentic web tomorrow: driving growth, protecting their brand, and leading in the next generation of digital experiences.</p><p>Visit <a href=\"https://himalayas.app/companies/schema-app\">Schema App</a> at  or on LinkedIn.</p><h3>About the Role</h3><p>As the Technical",
+      "pubDate": 1792760746,
+      "expiryDate": 1797944745,
+      "applicationLink": "https://himalayas.app/companies/schema-app/jobs/technical-solutions-engineer-3093745397?utm_source=api",
+      "guid": "https://himalayas.app/companies/schema-app/jobs/technical-solutions-engineer-3093745397"
+    },
+    {
+      "title": "Dealer Services Licensing Specialist",
+      "excerpt": "Dealer Services Licensing Specialist Description & Duties:The Dealer Services Licensing Specialist handles the entire licensing and insurance process for our Dealers, ensuring all licensing and insurance is active and up to date.",
+      "companyName": "Foundation Finance Company Careers",
+      "companySlug": "foundation-finance-company-careers",
+      "companyLogo": "https://cdn-images.himalayas.app/o2d2yb70315g4krnqzejy78tl0g8",
+      "employmentType": "Full Time",
+      "minSalary": 20,
+      "maxSalary": 22,
+      "salaryPeriod": "hourly",
+      "seniority": ["Mid-level"],
+      "currency": "USD",
+      "locationRestrictions": ["United States"],
+      "timezoneRestrictions": [-10, -9, -8, -7, -6, -5, 14],
+      "categories": [
+        "Licensing-Specialist",
+        "Regulatory-Compliance-Specialist",
+        "Insurance-Licensing-Specialist",
+        "Dealer-Services-Representative",
+        "Compliance-Specialist",
+        "Dealer-Operations-Specialist",
+        "Licensing-And-Compliance-Specialist",
+        "Dealer-Relations-Specialist",
+        "Dealer-Program-Coordinator"
+      ],
+      "parentCategories": [],
+      "description": "<h3>Dealer Services Licensing Specialist <strong>Description &amp; Duties:</strong>\n</h3><p>The Dealer Services Licensing Specialist handles the entire licensing and insurance process for our Dealers, ensuring all licensing and insurance is active and up to date. The role ensures Dealers meet our company standards of quality and competency by reviewing Dealer applications, fielding calls regarding license requirements, and making recommendations to Management.</p><p></p><h3>Pay Range</h3><p>USD $20.00 - USD $22.00 /Hr. </p><p><em><strong>Essential Duties and Responsibilities include the following. </strong></em><strong>Other duties may be assigned.</strong></p><ul>\n<li>Accurately enter new and existing dealers’ information and upload supporting documentation in all operating system(s), verify notes are properly documented per company policy.</li>\n<li>Coordinate with staff and managers to help resolve customer verification/document issues by contacting dealers for any missing items: stipulations, signed documents, liability insurance, required state licensing, etc.</li>\n<li>Utilize State Licensing Boards’ websites to locate and verify lead and dealers’ business, finance, and or cont",
+      "pubDate": 1792760740,
+      "expiryDate": 1797944738,
+      "applicationLink": "https://himalayas.app/companies/foundation-finance-company-careers/jobs/dealer-services-licensing-specialist?utm_source=api",
+      "guid": "https://himalayas.app/companies/foundation-finance-company-careers/jobs/dealer-services-licensing-specialist"
+    }
+  ]
+}

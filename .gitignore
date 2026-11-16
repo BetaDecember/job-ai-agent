@@ -1,0 +1,32 @@
+node_modules/
+dist/
+out/
+release/
+*.tsbuildinfo
+.turbo/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+.vite/
+
+# Local databases and release artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.dmg
+*.blockmap
+
+# Signing material
+*.pem
+*.key
+*.p12
+*.mobileprovision
+
+# Editor state
+.vscode/
+.idea/
